@@ -1,15 +1,19 @@
 <p align="center">
-  <img src="me.jpg" width="200" alt="Ahmed Hamdy" />
+  <img src="me.jpg" width="700" alt="Ahmed Hamdy Abdelaziz" />
 </p>
 
 <h1 align="center">Ahmed Hamdy</h1>
 <h3 align="center">Machine Learning Engineer</h3>
 
-<p align="center">
-  <a href="https://web-virid-sigma-xl71x74kef.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00599C?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ahmed-hamdy-4569a8360/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ahmedhamdyabdelaziz094@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+<div align="center">
+
+| | |
+|---|---|
+| LinkedIn | [linkedin.com/in/ahmed-hamdy-4569a8360](https://www.linkedin.com/in/ahmed-hamdy-4569a8360/) |
+| Portfolio | [web-virid-sigma-xl71x74kef.vercel.app](https://web-virid-sigma-xl71x74kef.vercel.app/) |
+| Email | [ahmedhamdyabdelaziz094@gmail.com](mailto:ahmedhamdyabdelaziz094@gmail.com) |
+
+</div>
 
 ---
 
@@ -58,16 +62,20 @@ Currently training in production ML workflows through Microsoft's track at the D
 
 ---
 
+### Certifications
+
+| Certification | Issuer | Year | Credential |
+|---|---|---|---|
+| Machine Learning, Microsoft Track | Digital Egypt Pioneers Initiative (DEPI) | YEAR | [View certificate](CERTIFICATE_LINK) |
+| Certification name | Issuer | YEAR | [View certificate](CERTIFICATE_LINK) |
+| Certification name | Issuer | YEAR | [View certificate](CERTIFICATE_LINK) |
+
+---
+
 ### GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahmedhamdy-DS&show_icons=true&theme=radical&hide_border=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmedhamdy-DS&layout=compact&theme=radical&hide_border=true" />
 </p>
-
----
-
-### Contact
-
-Reach out via the links above for questions about ML, data engineering, or collaboration.
 
