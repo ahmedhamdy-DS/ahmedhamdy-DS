@@ -68,17 +68,6 @@ Currently training in production ML workflows through Microsoft's track at the D
 
 ---
 
-### Certifications
-
-<div align="center">
-
-| Certification | Issuer | Year |
-|---|---|---|
-| Machine Learning, Microsoft Track | Digital Egypt Pioneers Initiative (DEPI) | YEAR |
-| Certification name | Issuer | YEAR |
-| Certification name | Issuer | YEAR |
-
-</div>
 
 ---
 
